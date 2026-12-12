@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WorkPlatform.Application/WorkPlatform.Application.csproj" />
+    <Project Path="src/WorkPlatform.Domain/WorkPlatform.Domain.csproj" />
+    <Project Path="src/WorkPlatform.Infrastructure/WorkPlatform.Infrastructure.csproj" />
+    <Project Path="src/WorkPlatform.Mcp/WorkPlatform.Mcp.csproj" />
+    <Project Path="src/WorkPlatform.Service/WorkPlatform.Service.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WorkPlatform.Tests/WorkPlatform.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/WorkPlatform.FakeCrm/WorkPlatform.FakeCrm.csproj" />
+    <Project Path="tools/WorkPlatform.FakeZalo/WorkPlatform.FakeZalo.csproj" />
+  </Folder>
+</Solution>
